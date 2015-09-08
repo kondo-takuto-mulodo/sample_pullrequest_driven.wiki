@@ -4,7 +4,7 @@ The repository is for learning pull request driven development.
 
 ## Flow
 
-1. At first, you need to create new issue for your task and pull request. For making your task be clear, write issue as TODO list with the following format. 
+1\. At first, you need to create new issue for your task and pull request. For making your task be clear, write issue as TODO list with the following format. Actually it's better to consider TODO format each project.
 ```
 e.g
 
@@ -18,7 +18,8 @@ Writing outline of the issue at here.
 - [ ] foo Bar
  
 ## Additional Tasks
-If new tasks are added after start working, write them at here for understanding those tasks are additional tasks.
+If new tasks are added after start working, 
+write them at here for understanding those tasks are additional tasks.
 - [ ] foo Bar
 - [ ] foo Bar
 - [ ] foo Bar
@@ -32,3 +33,23 @@ If a issue has parent issue, write link as issue number at here.
 #### Note
 If a issue has some notes, write it at here.
 ```
+
+2\. To create new branch for related issue.
+```
+git checkout -b "#[your issue number]"
+git push origin "#[your issue number]"
+```
+
+3\. To do empty commit for creating new pull request.
+```
+git commit --allow-empty
+git push origin "#[your issue number]"
+``` 
+
+4\. To create new pull request.
+
+5\. Start coding.
+
+6\. Request review code.
+
+7\. Request merge branch.
