@@ -11,7 +11,7 @@ e.g
 ## Outline
 Writing outline of the issue at here.
  
-## Features of modification
+## Features of development
 - [ ] foo Bar
   - [ ] foo Bar
   - [ ] foo Bar
