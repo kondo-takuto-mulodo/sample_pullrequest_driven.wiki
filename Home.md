@@ -56,7 +56,6 @@ https://github.com/kondo-takuto-mulodo/sample_pullrequest_driven/commit/c4dbc632
 
 - To add prefix "[WIP]" and suffix "#[your issue number]" to the tile.
 - "[WIP]" means "Work in progress". It indicates the issue work in progress.
-- 
 
 https://github.com/kondo-takuto-mulodo/sample_pullrequest_driven/pull/2
 
