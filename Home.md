@@ -24,10 +24,10 @@ write them at here for understanding those tasks are additional tasks.
 - [ ] foo Bar
 - [ ] foo Bar
  
-### Related issues
+## Related issues
 If a issue has related tasks, write link as issue number at here.
  
-### Parent issue
+## Parent issue
 If a issue has parent issue, write link as issue number at here.
  
 #### Note
