@@ -34,6 +34,8 @@ If a issue has parent issue, write link as issue number at here.
 If a issue has some notes, write it at here.
 ```
 
+Sample: https://github.com/kondo-takuto-mulodo/sample_pullrequest_driven/issues/1
+
 2\. To create new branch for related issue.
 ```
 git checkout -b "#[your issue number]"
