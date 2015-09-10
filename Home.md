@@ -50,6 +50,8 @@ git commit --allow-empty
 git push origin "#[your issue number]"
 ``` 
 
+https://github.com/kondo-takuto-mulodo/sample_pullrequest_driven/commit/c4dbc632fcc3e51d293345aaa9d2b304dca5b4a6
+
 4\. To create new pull request.
 
 5\. Start coding.
