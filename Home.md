@@ -54,6 +54,8 @@ https://github.com/kondo-takuto-mulodo/sample_pullrequest_driven/commit/c4dbc632
 
 4\. To create new pull request.
 
+https://github.com/kondo-takuto-mulodo/sample_pullrequest_driven/pull/2
+
 5\. Start coding.
 
 6\. Request review code.
