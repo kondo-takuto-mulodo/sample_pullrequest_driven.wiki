@@ -42,6 +42,8 @@ git checkout -b "#[your issue number]"
 git push origin "#[your issue number]"
 ```
 
+https://github.com/kondo-takuto-mulodo/sample_pullrequest_driven/tree/%231
+
 3\. To do empty commit for creating new pull request.
 ```
 git commit --allow-empty
